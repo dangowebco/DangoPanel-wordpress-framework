@@ -1,0 +1,1083 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"Project-Id-Version: DangoPanel — Settings Framework\n"
+"POT-Creation-Date: 2026-12-01 22:18+0330\n"
+"PO-Revision-Date: 2026-12-01 22:18+0330\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 2.2\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-Flags-xgettext: --add-comments=translators:\n"
+"X-Poedit-WPHeader: dango-panel.php\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Poedit-KeywordsList: __;_e;_n:1,2;_x:1,2c;_ex:1,2c;_nx:4c,1,2;esc_attr__;"
+"esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;_n_noop:1,2;"
+"_nx_noop:3c,1,2;__ngettext_noop:1,2\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPathExcluded-0: *.js\n"
+
+#: DWCOFields.php:245
+msgid "Show/Hide password"
+msgstr ""
+
+#: DWCOFields.php:567 DWCOFields.php:958 DWCOFields.php:1129
+#: DWCOSettingsSetup.php:472
+msgid "Choose Icon"
+msgstr ""
+
+#: DWCOFields.php:624 DWCOFields.php:939 DWCOFields.php:1166
+#: DWCOSettingsSetup.php:457
+msgid "No image selected"
+msgstr ""
+
+#: DWCOFields.php:628 DWCOFields.php:943 DWCOFields.php:1169
+msgid "Upload Image"
+msgstr ""
+
+#: DWCOFields.php:629 DWCOFields.php:944 DWCOFields.php:1170
+#: DWCOSettingsSetup.php:473
+msgid "Remove"
+msgstr ""
+
+#: DWCOFields.php:694 DWCOFields.php:1036
+msgid "Add Item"
+msgstr ""
+
+#: DWCOFields.php:995 DWCOFields.php:1607 DWCOSettingsSetup.php:474
+msgid "Copy code"
+msgstr ""
+
+#: DWCOFields.php:1186 DWCOFields.php:1255
+msgid "Select options..."
+msgstr ""
+
+#: DWCOFields.php:1220 DWCOFields.php:1300 DWCOSettingsSetup.php:455
+#: options.php:246
+msgid "Add Images"
+msgstr ""
+
+#: DWCOFields.php:1499
+msgid "Click Me"
+msgstr ""
+
+#: DWCOFields.php:1685 DWCOFields.php:1817 DWCOFields.php:1822
+msgid "Enabled"
+msgstr ""
+
+#: DWCOFields.php:1685
+msgid "Disabled"
+msgstr ""
+
+#: DWCOFields.php:1687
+msgid "Yes"
+msgstr ""
+
+#: DWCOFields.php:1687
+msgid "No"
+msgstr ""
+
+#: DWCOFields.php:1694
+msgid "Unknown"
+msgstr ""
+
+#: DWCOFields.php:1722
+msgid "Database Tables Status"
+msgstr ""
+
+#: DWCOFields.php:1725
+msgid "Existing"
+msgstr ""
+
+#: DWCOFields.php:1726 DWCOFields.php:1762
+msgid "Missing"
+msgstr ""
+
+#: DWCOFields.php:1727
+msgid "Total"
+msgstr ""
+
+#: DWCOFields.php:1735
+msgid "Warning: Some tables are missing"
+msgstr ""
+
+#. translators: 1: number of missing tables, 2: total number of required tables.
+#: DWCOFields.php:1737
+#, php-format
+msgid "%1$d out of %2$d required tables were not found in the database."
+msgstr ""
+
+#. translators: %d: number of required tables.
+#: DWCOFields.php:1745
+#, php-format
+msgid "All %d required tables are properly created in the database."
+msgstr ""
+
+#: DWCOFields.php:1749
+msgid "Table Name"
+msgstr ""
+
+#: DWCOFields.php:1749
+msgid "Status"
+msgstr ""
+
+#: DWCOFields.php:1758
+msgid "Exists"
+msgstr ""
+
+#: DWCOFields.php:1772
+msgid "PHP Configuration"
+msgstr ""
+
+#: DWCOFields.php:1773
+msgid "PHP Version"
+msgstr ""
+
+#: DWCOFields.php:1774
+msgid "Memory Limit"
+msgstr ""
+
+#: DWCOFields.php:1775
+msgid "Max Execution Time"
+msgstr ""
+
+#: DWCOFields.php:1776
+msgid "Post Max Size"
+msgstr ""
+
+#: DWCOFields.php:1777
+msgid "Upload Max Filesize"
+msgstr ""
+
+#: DWCOFields.php:1781
+msgid "WordPress"
+msgstr ""
+
+#: DWCOFields.php:1782
+msgid "WordPress Version"
+msgstr ""
+
+#: DWCOFields.php:1783
+msgid "Debug Mode"
+msgstr ""
+
+#: DWCOFields.php:1784
+msgid "Language"
+msgstr ""
+
+#: DWCOFields.php:1785
+msgid "Multisite"
+msgstr ""
+
+#: DWCOFields.php:1786
+msgid "Timezone"
+msgstr ""
+
+#: DWCOFields.php:1790
+msgid "Theme"
+msgstr ""
+
+#: DWCOFields.php:1791
+msgid "Theme Name"
+msgstr ""
+
+#: DWCOFields.php:1792
+msgid "Theme Version"
+msgstr ""
+
+#: DWCOFields.php:1796
+msgid "Server"
+msgstr ""
+
+#: DWCOFields.php:1797
+msgid "Server Software"
+msgstr ""
+
+#: DWCOFields.php:1798
+msgid "MySQL Version"
+msgstr ""
+
+#: DWCOFields.php:1799
+msgid "Active Plugins"
+msgstr ""
+
+#: DWCOFields.php:1803
+msgid "Framework"
+msgstr ""
+
+#: DWCOFields.php:1804
+msgid "DangoPanel Framework Version"
+msgstr ""
+
+#: DWCOFields.php:1808
+msgid "PHP Extensions"
+msgstr ""
+
+#: DWCOSettingsSetup.php:133 DWCOSettingsSetup.php:135
+#: DWCOSettingsSetup.php:137
+msgid "Settings"
+msgstr ""
+
+#: DWCOSettingsSetup.php:448 DWCOSettingsSetup.php:755
+msgid "Settings saved successfully."
+msgstr ""
+
+#: DWCOSettingsSetup.php:449 DWCOSettingsSetup.php:759
+msgid "No changes were made."
+msgstr ""
+
+#: DWCOSettingsSetup.php:450 DWCOSettingsSetup.php:762
+msgid "Error saving settings."
+msgstr ""
+
+#: DWCOSettingsSetup.php:451
+msgid "Are you sure you want to delete this item?"
+msgstr ""
+
+#: DWCOSettingsSetup.php:452
+msgid "Select Image"
+msgstr ""
+
+#: DWCOSettingsSetup.php:453
+msgid "Select Images"
+msgstr ""
+
+#: DWCOSettingsSetup.php:454
+msgid "Use this image"
+msgstr ""
+
+#: DWCOSettingsSetup.php:456
+msgid "Replace image"
+msgstr ""
+
+#: DWCOSettingsSetup.php:458 options.php:38
+msgid "This field is required."
+msgstr ""
+
+#: DWCOSettingsSetup.php:459 DWCOSettingsSetup.php:1012
+msgid "Please enter a valid email address."
+msgstr ""
+
+#: DWCOSettingsSetup.php:460
+msgid "Invalid value."
+msgstr ""
+
+#: DWCOSettingsSetup.php:461
+msgid "Please fix the errors before saving."
+msgstr ""
+
+#: DWCOSettingsSetup.php:462
+msgid "Settings exported successfully."
+msgstr ""
+
+#: DWCOSettingsSetup.php:463
+msgid "Settings imported successfully. Reloading..."
+msgstr ""
+
+#: DWCOSettingsSetup.php:464
+msgid "Are you sure you want to reset all settings to default?"
+msgstr ""
+
+#: DWCOSettingsSetup.php:465
+msgid "Are you sure you want to import settings?"
+msgstr ""
+
+#: DWCOSettingsSetup.php:466
+msgid "Settings reset to default. Reloading..."
+msgstr ""
+
+#: DWCOSettingsSetup.php:467
+msgid "Settings auto-saved."
+msgstr ""
+
+#: DWCOSettingsSetup.php:468
+msgid "You have unsaved changes."
+msgstr ""
+
+#: DWCOSettingsSetup.php:469
+msgid "Maximum items reached."
+msgstr ""
+
+#: DWCOSettingsSetup.php:470
+msgid "Minimum items required."
+msgstr ""
+
+#: DWCOSettingsSetup.php:471
+msgid "New item"
+msgstr ""
+
+#: DWCOSettingsSetup.php:475
+msgid "Copy completed successfully."
+msgstr ""
+
+#: DWCOSettingsSetup.php:476
+msgid "Copy failed."
+msgstr ""
+
+#: DWCOSettingsSetup.php:530
+msgid "Settings template file not found."
+msgstr ""
+
+#: DWCOSettingsSetup.php:719 DWCOSettingsSetup.php:1167
+#: DWCOSettingsSetup.php:1186 DWCOSettingsSetup.php:1259
+msgid "Security check failed."
+msgstr ""
+
+#: DWCOSettingsSetup.php:723 DWCOSettingsSetup.php:1170
+#: DWCOSettingsSetup.php:1189 DWCOSettingsSetup.php:1262
+msgid "You do not have permission to do this."
+msgstr ""
+
+#: DWCOSettingsSetup.php:727
+msgid "No data received."
+msgstr ""
+
+#: DWCOSettingsSetup.php:1015 options.php:302
+msgid "Please enter a valid URL."
+msgstr ""
+
+#: DWCOSettingsSetup.php:1018
+msgid "Please enter a valid number."
+msgstr ""
+
+#: DWCOSettingsSetup.php:1022
+msgid "Invalid format."
+msgstr ""
+
+#: DWCOSettingsSetup.php:1192
+msgid "Error uploading file."
+msgstr ""
+
+#: DWCOSettingsSetup.php:1199
+msgid "Invalid JSON file."
+msgstr ""
+
+#: DWCOSettingsSetup.php:1208
+msgid "Could not save imported settings."
+msgstr ""
+
+#: DWCOSettingsSetup.php:1211
+msgid "Settings imported successfully."
+msgstr ""
+
+#: DWCOSettingsSetup.php:1267
+msgid "Settings reset to default."
+msgstr ""
+
+#: contents/demo-content.php:13
+msgid "This tab is loaded from contents/demo-content.php"
+msgstr ""
+
+#: contents/demo-content.php:19
+msgid "(no value saved yet)"
+msgstr ""
+
+#: contents/demo-content.php:20
+msgid "Example — reading a saved option: "
+msgstr ""
+
+#: contents/demo-content.php:24
+msgid ""
+"You can render anything here: shortcodes, forms, dashboards, help pages…"
+msgstr ""
+
+#: dango-panel.php:73
+msgid "DangoPanel"
+msgstr ""
+
+#: dango-panel.php:74 dango-panel.php:75
+msgid "DangoPanel Settings"
+msgstr ""
+
+#: options.php:20
+msgid "Basic Fields"
+msgstr ""
+
+#: options.php:28
+msgid "Basic Input Fields"
+msgstr ""
+
+#: options.php:29
+msgid "This heading is for visual organization only."
+msgstr ""
+
+#: options.php:35
+msgid "Text Input"
+msgstr ""
+
+#: options.php:36
+msgid "Enter your text here..."
+msgstr ""
+
+#: options.php:44
+msgid "Number Input"
+msgstr ""
+
+#: options.php:45
+msgid "Enter a number..."
+msgstr ""
+
+#: options.php:55
+msgid "Textarea"
+msgstr ""
+
+#: options.php:56
+msgid "Write your content here..."
+msgstr ""
+
+#: options.php:64
+msgid "Password Field"
+msgstr ""
+
+#: options.php:65
+msgid "Enter password..."
+msgstr ""
+
+#: options.php:71
+msgid "Range Slider"
+msgstr ""
+
+#: options.php:82
+msgid "Switch / Toggle"
+msgstr ""
+
+#: options.php:83
+msgid "Toggle switch. Acts as a condition trigger for the next field."
+msgstr ""
+
+#: options.php:90
+msgid "Conditional Text (==)"
+msgstr ""
+
+#: options.php:91
+msgid "Appears only when the switch above is ON."
+msgstr ""
+
+#: options.php:92
+msgid "I appear when switch is ON..."
+msgstr ""
+
+#: options.php:100
+msgid "Select / Dropdown"
+msgstr ""
+
+#: options.php:101
+msgid "Changing this will conditionally show/hide fields below."
+msgstr ""
+
+#: options.php:103 options.php:637
+msgid "--- Select ---"
+msgstr ""
+
+#: options.php:104
+msgid "First Option"
+msgstr ""
+
+#: options.php:105
+msgid "Second Option"
+msgstr ""
+
+#: options.php:106
+msgid "Third Option"
+msgstr ""
+
+#: options.php:107
+msgid "Fourth Option"
+msgstr ""
+
+#: options.php:115
+msgid "Conditional Textarea (==)"
+msgstr ""
+
+#: options.php:116
+msgid "Appears only when \"Third Option\" is selected."
+msgstr ""
+
+#: options.php:117
+msgid "Write details for option 3..."
+msgstr ""
+
+#: options.php:125
+msgid "Conditional Number (!=)"
+msgstr ""
+
+#: options.php:126
+msgid "Appears when NOT \"First Option\"."
+msgstr ""
+
+#: options.php:136
+msgid "Checkbox Group"
+msgstr ""
+
+#: options.php:137
+msgid "Multiple selection checkboxes."
+msgstr ""
+
+#: options.php:145
+msgid "Conditional: in operator"
+msgstr ""
+
+#: options.php:146
+msgid "Appears when \"red\" is selected."
+msgstr ""
+
+#: options.php:153
+msgid "Radio Buttons"
+msgstr ""
+
+#: options.php:161
+msgid "Conditional Size Note (==)"
+msgstr ""
+
+#: options.php:162
+msgid "Appears when \"Large\" is selected."
+msgstr ""
+
+#: options.php:169
+msgid "Color Picker"
+msgstr ""
+
+#: options.php:176
+msgid "Date Picker (Gregorian)"
+msgstr ""
+
+#: options.php:184
+msgid "Date Picker (Jalali)"
+msgstr ""
+
+#: options.php:185
+msgid "Select a date..."
+msgstr ""
+
+#: options.php:195
+msgid "Date with Range"
+msgstr ""
+
+#: options.php:196
+msgid "Only dates between 2024-01-01 and 2025-12-31."
+msgstr ""
+
+#: options.php:205
+msgid "Time Picker"
+msgstr ""
+
+#: options.php:217
+msgid "Advanced Fields"
+msgstr ""
+
+#: options.php:225
+msgid "Advanced Field Types"
+msgstr ""
+
+#: options.php:231
+msgid "Icon Picker"
+msgstr ""
+
+#: options.php:232
+msgid "Choose from the bundled Tabler SVG icon set."
+msgstr ""
+
+#: options.php:239
+msgid "Image Upload"
+msgstr ""
+
+#: options.php:245
+msgid "Image Gallery"
+msgstr ""
+
+#: options.php:253
+msgid "Multi Select"
+msgstr ""
+
+#: options.php:254
+msgid "Select categories..."
+msgstr ""
+
+#: options.php:267
+msgid "WYSIWYG Editor"
+msgstr ""
+
+#: options.php:274
+msgid "Code Editor (CSS)"
+msgstr ""
+
+#: options.php:283
+msgid "Code Editor (JavaScript)"
+msgstr ""
+
+#: options.php:292
+msgid "Email Validation"
+msgstr ""
+
+#: options.php:294
+msgid "Please enter a valid email."
+msgstr ""
+
+#: options.php:300
+msgid "URL Validation"
+msgstr ""
+
+#: options.php:308
+msgid "Action Button"
+msgstr ""
+
+#: options.php:309
+msgid "Clear Cache"
+msgstr ""
+
+#: options.php:317
+msgid "Banners, Info Boxes, and Notes"
+msgstr ""
+
+#: options.php:325
+msgid "DangoPanel Banner"
+msgstr ""
+
+#: options.php:335
+msgid "Conditional Banner"
+msgstr ""
+
+#: options.php:342
+msgid "Special Offer!"
+msgstr ""
+
+#: options.php:342
+#, php-format
+msgid "Get 30% off on all products this week."
+msgstr ""
+
+#: options.php:348
+msgid "Warning:"
+msgstr ""
+
+#: options.php:348
+msgid "This is a conditional HTML block."
+msgstr ""
+
+#: options.php:356
+msgid "Discount Available!"
+msgstr ""
+
+#: options.php:357
+#, php-format
+msgid "Use code <strong>DANGO50</strong> for 50% off your purchase."
+msgstr ""
+
+#: options.php:360
+msgid "Copy Code"
+msgstr ""
+
+#: options.php:371
+msgid "Need Help?"
+msgstr ""
+
+#: options.php:372
+msgid "Check our documentation for detailed guides and tutorials."
+msgstr ""
+
+#: options.php:375
+msgid "View Docs"
+msgstr ""
+
+#: options.php:387
+msgid "Important Update"
+msgstr ""
+
+#: options.php:388
+msgid "A new version is available. Update now to get the latest features."
+msgstr ""
+
+#: options.php:391
+msgid "Update Now"
+msgstr ""
+
+#: options.php:396
+msgid "Copy Changelog URL"
+msgstr ""
+
+#: options.php:406
+msgid "Text with Note"
+msgstr ""
+
+#: options.php:407
+msgid "This field has a note below it."
+msgstr ""
+
+#: options.php:408
+msgid "Enter value..."
+msgstr ""
+
+#: options.php:410
+msgid "<strong>Tip:</strong> Use English letters and hyphens only."
+msgstr ""
+
+#: options.php:418
+msgid "Text with Warning Note"
+msgstr ""
+
+#: options.php:419
+msgid "This field has a warning note."
+msgstr ""
+
+#: options.php:421
+msgid "<strong>Warning:</strong> Changing this value may break your site."
+msgstr ""
+
+#: options.php:429
+msgid "Text with Error Note"
+msgstr ""
+
+#: options.php:430
+msgid "This field has an error note."
+msgstr ""
+
+#: options.php:432
+msgid "<strong>Attention:</strong> This action is irreversible."
+msgstr ""
+
+#: options.php:440
+msgid "Text with Success Note"
+msgstr ""
+
+#: options.php:441
+msgid "This field has a success note."
+msgstr ""
+
+#: options.php:443
+msgid "<strong>Great!</strong> Everything is configured correctly."
+msgstr ""
+
+#: options.php:456
+msgid "Conditional Logic"
+msgstr ""
+
+#: options.php:464
+msgid "All Conditional Operators"
+msgstr ""
+
+#: options.php:470
+msgid "Master Switch"
+msgstr ""
+
+#: options.php:476
+msgid "Operator: =="
+msgstr ""
+
+#: options.php:482
+msgid "Operator: !="
+msgstr ""
+
+#: options.php:488
+msgid "Source Text"
+msgstr ""
+
+#: options.php:489
+msgid "Type something..."
+msgstr ""
+
+#: options.php:494
+msgid "Operator: empty"
+msgstr ""
+
+#: options.php:500
+msgid "Operator: not_empty"
+msgstr ""
+
+#: options.php:507
+msgid "Layout Type"
+msgstr ""
+
+#: options.php:514
+msgid "Grid Columns"
+msgstr ""
+
+#: options.php:523
+msgid "> operator"
+msgstr ""
+
+#: options.php:529
+msgid "<= operator"
+msgstr ""
+
+#: options.php:535
+msgid "List Style"
+msgstr ""
+
+#: options.php:543
+msgid "Masonry Gap"
+msgstr ""
+
+#: options.php:552
+msgid "Features"
+msgstr ""
+
+#: options.php:559
+msgid "contains operator"
+msgstr ""
+
+#: options.php:565
+msgid "in operator"
+msgstr ""
+
+#: options.php:572
+msgid "Multiple Conditions (AND/OR)"
+msgstr ""
+
+#: options.php:573
+msgid ""
+"This field appears only when Master Switch is ON AND Layout Type is Grid."
+msgstr ""
+
+#: options.php:585
+msgid "AND Condition"
+msgstr ""
+
+#: options.php:586
+msgid "Visible when Master Switch ON AND Grid selected."
+msgstr ""
+
+#: options.php:598
+msgid "OR Condition"
+msgstr ""
+
+#: options.php:599
+msgid "Visible when Layout is List OR Masonry."
+msgstr ""
+
+#: options.php:617
+msgid "Repeater Fields"
+msgstr ""
+
+#: options.php:625
+msgid "Repeater with Conditional Logic"
+msgstr ""
+
+#: options.php:631
+msgid "Team Members"
+msgstr ""
+
+#: options.php:632
+msgid "Add Member"
+msgstr ""
+
+#: options.php:636
+msgid "Name"
+msgstr ""
+
+#: options.php:637
+msgid "Role"
+msgstr ""
+
+#: options.php:638
+msgid "GitHub URL (conditional)"
+msgstr ""
+
+#: options.php:639
+msgid "Dribbble URL (conditional)"
+msgstr ""
+
+#: options.php:640
+msgid "Active"
+msgstr ""
+
+#: options.php:641
+msgid "Avatar"
+msgstr ""
+
+#: options.php:642
+msgid "Theme Color"
+msgstr ""
+
+#: options.php:643
+msgid "Social Icon"
+msgstr ""
+
+#: options.php:644
+msgid "Bio"
+msgstr ""
+
+#: options.php:645
+msgid "Field with Note"
+msgstr ""
+
+#: options.php:645
+msgid "<strong>Tip:</strong> This is a note inside repeater."
+msgstr ""
+
+#: options.php:652
+msgid "Nested Repeater"
+msgstr ""
+
+#: options.php:653
+msgid "Repeater inside repeater."
+msgstr ""
+
+#: options.php:659
+msgid "Main Menu"
+msgstr ""
+
+#: options.php:660
+msgid "Add Menu Item"
+msgstr ""
+
+#: options.php:663
+msgid "Menu Title"
+msgstr ""
+
+#: options.php:664
+msgid "Menu Icon"
+msgstr ""
+
+#: options.php:668
+msgid "Sub Menu Items"
+msgstr ""
+
+#: options.php:669
+msgid "Add Sub Item"
+msgstr ""
+
+#: options.php:672
+msgid "Sub Title"
+msgstr ""
+
+#: options.php:673
+msgid "Sub URL"
+msgstr ""
+
+#: options.php:674
+msgid "Sub Icon"
+msgstr ""
+
+#: options.php:688
+msgid "Social Media"
+msgstr ""
+
+#: options.php:693
+msgid "Facebook"
+msgstr ""
+
+#: options.php:695
+msgid "Facebook URL"
+msgstr ""
+
+#: options.php:696
+msgid "Show Facebook"
+msgstr ""
+
+#: options.php:700
+msgid "Twitter"
+msgstr ""
+
+#: options.php:702
+msgid "Twitter URL"
+msgstr ""
+
+#: options.php:706
+msgid "Instagram"
+msgstr ""
+
+#: options.php:708
+msgid "Instagram URL"
+msgstr ""
+
+#: options.php:712
+msgid "Telegram"
+msgstr ""
+
+#: options.php:714
+msgid "Telegram URL"
+msgstr ""
+
+#: options.php:718
+msgid "YouTube"
+msgstr ""
+
+#: options.php:720
+msgid "YouTube URL"
+msgstr ""
+
+#: options.php:731
+msgid "System Info"
+msgstr ""
+
+#: options.php:739
+msgid "System Information"
+msgstr ""
+
+#: options.php:740
+msgid "Server, PHP, WordPress, active extensions, and database tables details."
+msgstr ""
+
+#: options.php:746
+msgid "Full System Report"
+msgstr ""
+
+#: options.php:770
+msgid "Content File Demo"
+msgstr ""
+
+#: template/template.php:28
+msgid "Settings configuration not found. Please check options.php file."
+msgstr ""
+
+#: template/template.php:120
+msgid "Save Settings"
+msgstr ""
+
+#: template/template.php:121
+msgid "Saving..."
+msgstr ""
+
+#: template/template.php:133
+msgid "Toggle menu mode"
+msgstr ""
+
+#: template/template.php:138
+msgid "Toggle dark mode"
+msgstr ""
+
+#: template/template.php:151
+msgid "Search settings..."
+msgstr ""
+
+#: template/template.php:181
+msgid "Content file not found."
+msgstr ""
+
+#: template/template.php:216
+msgid "Select Icon"
+msgstr ""
+
+#: template/template.php:219
+msgid "Search icons..."
+msgstr ""
+
+#: template/template.php:235
+msgid "Export Settings"
+msgstr ""
+
+#: template/template.php:239
+msgid "Import Settings"
+msgstr ""
+
+#: template/template.php:244
+msgid "Reset Settings"
+msgstr ""
+
+#. Plugin Name of the plugin/theme
+msgid "DangoPanel — Settings Framework"
+msgstr ""
+
+#. Description of the plugin/theme
+msgid ""
+"Multi-instance settings framework for WordPress with 26 field types, full "
+"RTL support and a built-in Jalali calendar."
+msgstr ""
+
+#. Author of the plugin/theme
+msgid "DangoWeb"
+msgstr ""
