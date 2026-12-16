@@ -20,7 +20,7 @@ defined('ABSPATH') || exit();
 require_once plugin_dir_path(__FILE__) . 'updater.php';
 
 if (!defined('DWCO_PANEL_VERSION')) {
-    define('DWCO_PANEL_VERSION', '1.0.0');
+    define('DWCO_PANEL_VERSION', '1.0.1');
 }
 define('DWCO_PANEL_FILE', __FILE__);
 define('DWCO_PANEL_URL', plugin_dir_url(__FILE__));
