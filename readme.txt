@@ -134,6 +134,14 @@ The demo page also steps aside automatically as soon as any host plugin creates 
 
 == Changelog ==
 
+= 1.0.1 =
+* Added automatic update support.
+* Improved plugin update compatibility with WordPress.
+* Improved update package download handling.
+* Added fallback download server support.
+* Improved plugin information and changelog display.
+
+
 = 1.0.0 =
 First public release.
 

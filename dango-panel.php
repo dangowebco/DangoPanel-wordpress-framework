@@ -2,9 +2,9 @@
 
 /**
  * Plugin Name: DangoPanel — Settings Framework
- * Plugin URI: https://dangoweb.ir/product/buacc-wordpress-user-block-plugin/
+ * Plugin URI: https://dangoweb.ir/docs/dangopanel/?lang=en
  * Description: Multi-instance settings framework for WordPress with 26 field types, full RTL support and a built-in Jalali calendar.
- * Version:     1.0.0
+ * Version:     1.0.1
  * Author:      DangoWeb
  * Author URI: https://dangoweb.ir
  * License:     GPL v2 or later
@@ -16,6 +16,8 @@
  */
 
 defined('ABSPATH') || exit();
+
+require_once plugin_dir_path(__FILE__) . 'updater.php';
 
 if (!defined('DWCO_PANEL_VERSION')) {
     define('DWCO_PANEL_VERSION', '1.0.0');
